@@ -1,0 +1,20 @@
+{
+  "name": "fortress/suite",
+  "description": "FORTRESS — Laravel security package (Access Guard, Session Guard, Secure Form)",
+  "type": "library",
+  "license": "MIT",
+  "keywords": [
+    "security",
+    "laravel",
+    "csrf",
+    "owasp",
+    "access-control",
+    "fortress"
+  ],
+  "require": {
+    "php": ">=8.1"
+  },
+  "suggest": {
+    "fortress/laravel": "Install via path repo: fortress/laravel (see README.md)"
+  }
+}
